@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "base": "https://kasru.github.io/pilots2-installer/assets/v1.0/",
+  "source": "https://github.com/kasru/pilots2_re/releases/download/v1.0/",
+  "platforms": {
+    "win-x64": {
+      "pilots2-re_1.0_windows_amd64.zip": "24546a9d16523d8eb73e2dd05fed95b9e14efc1fcc2d9bf0d471676f66f26219"
+    },
+    "win-x86": {
+      "pilots2-re_1.0_windows_386.zip": "3d4bf43c0ca0c1c5993bd66460524cb2c4f2fd4a892ff9c486958afb8a36b6e5"
+    },
+    "linux-x64": {
+      "pilots2-re_1.0_linux_amd64.tar.gz": "31f0f20091c25685e54fadb45599cf7730a912f8a3c23c73fae615b43f359e1e"
+    },
+    "switch": {
+      "pilots2-re_1.0_nintendo_switch.zip": "86cdd7b4ee4c2b7952624b59df4962e718604aff3cdad1b0188763427ce08da9"
+    }
+  }
+}
